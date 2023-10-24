@@ -1,0 +1,1 @@
+https://github.com/ZatX1000/G.wiki.git
