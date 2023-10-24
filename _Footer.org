@@ -1,0 +1,26 @@
+package noi.mandiri.util;
+public class xxx
+{
+  static
+  {
+    System.loadLibrary("mandirinfc");
+  }
+  public static native String appID();
+  public static native byte[] commandAPDUforBalance();
+  public static native byte[] commandAPDUforNumber();
+  public static native byte[] commandAPDUforPrepaid();
+  public static native String ivKey();
+  public static native String sKey();
+}
+
+
+
+
+[25/10 00.01] Arjuna: ...
+2013-10-09 16:31:54 .....         4632         1245  res\layout-xlarge\main.xml
+2013-10-09 16:31:52 .....        60824        27475  classes.dex
+2013-09-03 19:01:54 .....        13432         5348  lib\armeabi\libmandirinfc.so
+2013-10-09 16:31:54 .....        10915         3889  META-INF\MANIFEST.MF
+2013-10-09 16:31:54 .....        10968         4071  META-INF\CERT.SF
+2013-10-09 16:31:54 .....         1504         1145  META-INF\CERT.RSA
+[25/10 00.02] Arjuna: SunOS ###stripped### 5.10 Generic_147440
